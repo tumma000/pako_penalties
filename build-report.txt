@@ -1,0 +1,18 @@
+Penalties Simulator V1.0.0 - Windows x64 release build
+timestampUtc=2026-12-10T14:53:22.3664586Z
+unity=6000.6.8f1
+result=Succeeded
+errors=0
+warnings=0
+sizeBytes=113170229
+sizeMiB=107.9
+durationSeconds=43.6
+executable=C:\Users\thoma\Desktop\penalties_simualtor\My project\Builds/Release/PenaltiesSimulator_v1.0.0\PenaltiesSimulator.exe
+executableSha256=d7769a788cd830dc6517163d3d1564decfabd491ebe139a342ec8c44c1b216a6
+developmentBuild=False
+scriptingBackend=Mono
+strippingLevel=Minimal
+graphicsApi=Direct3D11
+scenes:
+  0 Assets/_Project/Scenes/MainMenu.unity
+  1 Assets/_Project/Scenes/Stadium.unity

@@ -1,0 +1,8 @@
+Penalties Simulator V1.0.0
+Copyright (c) 2026. All rights reserved.
+
+Questo progetto e i suoi contenuti originali (codice, scene, materiali, texture, shader, audio, UI, documentazione) sono proprietari. Nessuna licenza di redistribuzione, modifica o uso commerciale è concessa senza autorizzazione scritta del titolare.
+
+La build include Unity e package Unity distribuiti secondo le rispettive licenze; vedere CREDITS.md. Unity Personal è usato secondo i termini della licenza Unity applicabile al titolare del progetto.
+
+Nessun asset di terze parti è incluso nella build oltre all'engine e ai package sopra citati.
