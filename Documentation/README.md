@@ -2,7 +2,7 @@
 
 Simulatore 3D di rigori per PC, sviluppato in Unity 6 con pipeline URP. Il progetto punta a un'esperienza arcade-realistica: scelta della zona da colpire, portiere avversario con IA, telecamera cinematografica, feedback audio/visivo e una presentazione da titolo premium.
 
-> **Stato attuale: V1.0.0 — release Windows x64 (M6 completata).** Il gioco include menu completo, selezione modalità e difficoltà, match a rigori con Attacco e Difesa, scoreboard, pausa, impostazioni, accessibilità, statistiche carriera, salvataggi robusti e log diagnostico. La build distribuibile è in `Builds/Release/PenaltiesSimulator_v1.0.0/` (Mono, D3D11, 1920x1080 `FullScreenWindow`); numeri finali, limiti noti, hash e QA sono nella sezione **M6 - Release V1.0.0** in fondo al documento.
+> **Stato attuale: V1.0.1 — release Windows x64 (aggiornamento UI e impostazioni).** Il gioco include menu completo, selezione modalità e difficoltà, match a rigori con Attacco e Difesa, scoreboard, pausa, impostazioni a categorie, accessibilità, statistiche carriera, salvataggi robusti e log diagnostico. La build distribuibile è in `Builds/Release/PenaltiesSimulator_v1.0.1/` (Mono, D3D11, 1920x1080 `FullScreenWindow`); i numeri di prestazioni della V1.0.0 restano validi, mentre modifiche, verifiche e hash della V1.0.1 sono nella sezione **M6.1 - Release V1.0.1** più sotto.
 
 ---
 
@@ -774,6 +774,25 @@ Dettaglio GPU/CPU e vista in `docs/m5-audit/performance-probe.txt`; catture per 
 
 ---
 
+## M6.1 - Release V1.0.1 (11/12/2026)
+
+Aggiornamento di interfaccia e impostazioni, senza modifiche a fisica, AI, bilanciamento o rendering.
+
+### Modifiche
+
+- Impostazioni a categorie (Grafica, Audio, Partita, Controlli, Accessibilità, Sistema) con rail laterale, pagina unica e footer compatto.
+- Hint localizzati per schermo intero, VSync, difficoltà, lingua e salvataggio automatico.
+- Menu principale e schermata modalità più compatti; palette blu notte/ciano del mockup approvato.
+- Cambio lingua IT/EN che aggiorna le schermate già aperte (impostazioni, pausa, selezione modalità, fine partita) senza perdere le altre preferenze né la difficoltà scelta.
+- Correzioni geometriche del pannello impostazioni: footer/reset non sovrapposti, chiusura dentro il pannello, hint ridimensionati.
+
+### Verifiche
+
+- PlayMode: **79/79 passati**.
+- EditMode: **12/12 passati**.
+- Scene rigenerate con `M4UISceneBuilder.RunFromMenu` e `M4FlowSceneBuilder.RunFromBatch` (entrambi PASS).
+- Build Windows x64 Mono, stripping Minimal, D3D11, LZ4HC; report e SHA-256 in `Builds/Release/PenaltiesSimulator_v1.0.1/build-report.txt`.
+
 ## M6 - Release V1.0.0 (10/12/2026)
 
 ### Checkpoint di sicurezza e ambito
@@ -858,3 +877,4 @@ Task: M5-9 Build Windows finale 0 errori/0 warning e smoke test completata 10:37
 Task: M5-10 Pulizia artefatti diagnostici e report M5 completata 10:38 - 10/12/2026.
 Task: M5-11 Riverifica test EditMode/PlayMode sull'albero finale completata 10:41 - 10/12/2026.
 
+Task: Animazioni tuffo portiere (sinistra/destra) completata 11:45 - 11/12/2026

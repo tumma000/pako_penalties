@@ -2,6 +2,31 @@
 
 Tutte le date sono in formato GG/MM/AAAA. Il progetto usa Unity 6000.6.8f1 e URP 17.6.0.
 
+## [1.0.1] - 11/12/2026
+
+### Aggiunto
+
+- Impostazioni organizzate per categorie (Grafica, Audio, Partita, Controlli, Accessibilità, Sistema) con navigazione laterale e una sola pagina visibile alla volta.
+- Testi di aiuto per schermo intero, VSync, difficoltà, lingua e salvataggio automatico, con etichette localizzate IT/EN.
+
+### Cambiato
+
+- Menu principale e schermata di selezione modalità più compatti e leggibili.
+- Palette e stile UI allineati al mockup blu notte/ciano approvato.
+- Il pannello impostazioni mostra i controlli raggruppati e riduce lo spazio vuoto, mantenendo tutte le opzioni esistenti.
+- Il cambio lingua aggiorna le schermate già aperte (impostazioni, pausa, selezione modalità, fine partita) senza ricaricare la scena.
+
+### Corretto
+
+- Il cambio lingua azzerava o scartava le altre impostazioni, inclusa la difficoltà scelta nella schermata modalità.
+- Sovrapposizione tra il testo di salvataggio automatico e il pulsante di ripristino.
+- Pulsante di chiusura che usciva dal pannello impostazioni.
+- Hint di difficoltà e lingua troppo larghi per la colonna dei contenuti.
+
+### Prestazioni
+
+- Nessuna modifica a fisica, AI, bilanciamento o rendering: i numeri della release V1.0.0 restano validi.
+
 ## [1.0.0] - 10/12/2026
 
 ### Aggiunto
